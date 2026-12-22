@@ -1,0 +1,14 @@
+# deckeditor_portal  
+   
+Author: ZZZ  
+  
+各卡牌遊戲 Deck Builder 的入口頁（GitHub Pages）。  
+- `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
+- `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
+  
+20261222 v1.1  
+1.新增search_index.html(Card Search)：只連結各deckeditor的search/index.html卡片搜尋頁  
+  目前收錄：WIXOSS(附シグニ猜名測驗)、NIVEL ARENA、NIJISANJI 7 Colors  
+2.Card Search可安裝成手機APP(PWA)：search_manifest.webmanifest、search_sw.js、search_icons/  
+  Android長按APP圖示可直接跳到各遊戲的搜尋頁；APP內點搜尋頁不會跳出到瀏覽器  
+3.Card Search APP圖示：黑底金色卡片＋白色放大鏡  

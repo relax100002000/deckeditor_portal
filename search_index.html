@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Card Search</title>
+<meta name="description" content="各卡牌遊戲卡片搜尋的入口">
+<meta name="theme-color" content="#7b3fe4">
+<link rel="manifest" href="search_manifest.webmanifest">
+<link rel="icon" href="search_icons/icon-192.png">
+<link rel="apple-touch-icon" href="search_icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Card Search">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+  :root{--bg:#f3f4f8;--card:#fff;--text:#1d2130;--sub:#6b7085;--line:#e3e5ee;--accent:#7b3fe4}
+  @media (prefers-color-scheme: dark){:root{--bg:#141218;--card:#1f1c26;--text:#eceef5;--sub:#9aa0b5;--line:#2f2b39;--accent:#9d6bff}}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--bg);color:var(--text);font-family:"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+       padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-tap-highlight-color:transparent}
+  header{max-width:720px;margin:0 auto;padding:28px 16px 4px;display:flex;align-items:center;gap:12px}
+  header img{width:44px;height:44px;border-radius:10px}
+  h1{margin:0;font-size:24px}
+  header p{margin:2px 0 0;color:var(--sub);font-size:13px}
+  main{max-width:720px;margin:0 auto;padding:16px 16px 24px;display:flex;flex-direction:column;gap:14px}
+  .item{display:flex;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .12s}
+  .item:active{transform:scale(.98)}
+  .logo{flex:0 0 132px;display:flex;align-items:center;justify-content:center;padding:12px;background:#fff;border-right:1px solid var(--line)}
+  .logo img{max-width:100%;max-height:64px;object-fit:contain}
+  .logo .fallback{display:none;font-weight:800;color:#222;text-align:center}
+  .logo.noimg img{display:none}.logo.noimg .fallback{display:block}
+  .info{flex:1;padding:12px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}
+  .info h2{margin:0;font-size:17px}
+  .info p{margin:0;color:var(--sub);font-size:13px}
+  .go{flex:0 0 40px;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:22px}
+  .extra{display:flex;gap:8px;margin:-6px 0 0 0;padding-left:4px}
+  .extra a{font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px}
+  footer{max-width:720px;margin:0 auto;padding:8px 16px 32px;text-align:center;color:var(--sub);font-size:12px}
+  footer a{color:var(--accent)}
+  #install{display:none;margin:0 auto 4px;border:0;border-radius:10px;background:var(--accent);color:#fff;font-size:15px;font-weight:600;padding:10px 18px}
+</style>
+</head>
+<body>
+<header>
+  <img src="search_icons/icon-192.png" alt="">
+  <div>
+    <h1>Card Search</h1>
+    <p>各卡牌遊戲的卡片搜尋</p>
+  </div>
+</header>
+<main>
+
+  <a class="item" href="https://relax100002000.github.io/WIXOSS_deckeditor/search/">
+    <div class="logo"><img src="https://www.takaratomy.co.jp/products/wixoss/wp-content/themes/wixoss2020/common/img/logo.png" alt="WIXOSS" onerror="this.parentNode.classList.add('noimg')"><span class="fallback">WIXOSS</span></div>
+    <div class="info"><h2>WIXOSS</h2><p>WIXOSS カード検索</p></div>
+    <div class="go">›</div>
+  </a>
+  <div class="extra"><a href="https://relax100002000.github.io/WIXOSS_deckeditor/search/quiz.html">シグニ猜名測驗</a></div>
+
+  <a class="item" href="https://relax100002000.github.io/NIVEL_ARENA_deckeditor/search/">
+    <div class="logo" style="background:#1a1a2e"><img src="img/nivel_arena_logo.webp" alt="NIVEL ARENA" onerror="this.parentNode.classList.add('noimg')"><span class="fallback" style="color:#fff">NIVEL ARENA</span></div>
+    <div class="info"><h2>NIVEL ARENA</h2><p>NIVEL ARENA カード検索</p></div>
+    <div class="go">›</div>
+  </a>
+
+  <a class="item" href="https://relax100002000.github.io/NIJISANJI_deckeditor/search/">
+    <div class="logo"><img src="https://www.takaratomy.co.jp/products/nijisanji-7colors/common/images/logo.svg" alt="NIJISANJI 7 Colors Card Game" onerror="this.parentNode.classList.add('noimg')"><span class="fallback">NIJISANJI 7 Colors</span></div>
+    <div class="info"><h2>NIJISANJI 7 Colors（にじなな）</h2><p>NIJISANJI 7 Colors カード検索</p></div>
+    <div class="go">›</div>
+  </a>
+
+</main>
+<footer>
+  <button id="install">安裝到手機主畫面</button>
+  <p><a href="index.html">Deck Builder Portal</a></p>
+</footer>
+<script>
+  if('serviceWorker' in navigator){ navigator.serviceWorker.register('search_sw.js').catch(function(){}); }
+  var deferred=null, btn=document.getElementById('install');
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred=e; btn.style.display='block'; });
+  btn.addEventListener('click', function(){ if(!deferred) return; deferred.prompt(); deferred.userChoice.finally(function(){ deferred=null; btn.style.display='none'; }); });
+  window.addEventListener('appinstalled', function(){ btn.style.display='none'; });
+</script>
+</body>
+</html>
