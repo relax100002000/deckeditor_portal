@@ -8,7 +8,8 @@ Author: ZZZ
   
 20261222 v1.1  
 1.新增search_index.html(Card Search)：只連結各deckeditor的search/index.html卡片搜尋頁  
-  目前收錄：WIXOSS(附シグニ猜名測驗)、NIVEL ARENA、NIJISANJI 7 Colors  
+  目前收錄：WIXOSS、NIVEL ARENA、NIJISANJI 7 Colors  
 2.Card Search可安裝成手機APP(PWA)：search_manifest.webmanifest、search_sw.js、search_icons/  
   Android長按APP圖示可直接跳到各遊戲的搜尋頁；APP內點搜尋頁不會跳出到瀏覽器  
 3.Card Search APP圖示：黑底金色卡片＋白色放大鏡  
+4.右上角「安裝 App」按鈕：瀏覽器支援時直接跳出安裝視窗，不支援時(如iPhone Safari)顯示手動安裝步驟(iPhone／Android／電腦)；以APP開啟時自動隱藏  
