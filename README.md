@@ -6,6 +6,9 @@ Author: ZZZ
 - `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
 - `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
   
+20261222 v1.5  
+1.Deck Builder Portal與Card Search新增控訴(accusation_deckeditor)，快取版本更新  
+  
 20261222 v1.4  
 1.Deck Builder Portal與Card Search新增魔獸世界 TCG(WOWTCG_deckeditor)，快取版本更新  
   

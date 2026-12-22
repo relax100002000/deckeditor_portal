@@ -2,7 +2,7 @@
   "id": "./search_index.html",
   "name": "Card Search",
   "short_name": "Card Search",
-  "description": "各卡牌遊戲卡片搜尋的入口（WIXOSS／NIVEL ARENA／NIJISANJI／hololive／ヴァイスシュヴァルツ／鳴潮／アンジュ・ユナイト／VIVIDZ／Z/X／Riftbound／スペルカードストライク／WoW TCG）",
+  "description": "各卡牌遊戲卡片搜尋的入口（WIXOSS／NIVEL ARENA／NIJISANJI／hololive／ヴァイスシュヴァルツ／鳴潮／アンジュ・ユナイト／VIVIDZ／Z/X／Riftbound／スペルカードストライク／WoW TCG／控訴）",
   "lang": "zh-Hant",
   "start_url": "./search_index.html",
   "scope": "/",
