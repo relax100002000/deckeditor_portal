@@ -6,6 +6,10 @@ Author: ZZZ
 - `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
 - `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
   
+20261222 v1.2  
+1.Card Search新增WIXOSS ALLSTAR(連到WIXOSS_deckeditor/search_allstar/)  
+2.Android長按APP圖示的捷徑新增WIXOSS ALLSTAR  
+  
 20261222 v1.1  
 1.新增search_index.html(Card Search)：只連結各deckeditor的search/index.html卡片搜尋頁  
   目前收錄：WIXOSS、NIVEL ARENA、NIJISANJI 7 Colors  
