@@ -1,6 +1,6 @@
 /* Card Search 入口頁的 service worker：只處理入口頁自己的檔案（網路優先、離線用快取）。
  * 各遊戲的搜尋頁有自己的 service worker，這裡不碰。 */
-var CACHE = 'cardsearch-portal-v11';
+var CACHE = 'cardsearch-portal-v12';
 var FILES = ['./search_index.html', './search_manifest.webmanifest', './search_icons/icon-192.png', './search_icons/icon-512.png', './img/nivel_arena_logo.webp'];
 self.addEventListener('install', function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){ return c.addAll(FILES); }).then(function(){ return self.skipWaiting(); }));
