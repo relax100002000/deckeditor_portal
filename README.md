@@ -6,6 +6,9 @@ Author: ZZZ
 - `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
 - `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
   
+20261224 v1.10  
+1.Deck Builder Portal與Card Search新增ファイアーエムブレム0（サイファ）(FEcipher_deckeditor)，快取版本更新  
+  
 20261223 v1.9  
 1.Deck Builder Portal與Card Search：魔獸世界 TCG、控訴、桜降る代に決闘を、Shadowverse EVOLVE、DUEL MASTERS PLAY'S 改用正式logo(原本只顯示文字)，logo存於img/  
   
