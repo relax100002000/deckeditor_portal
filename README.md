@@ -6,9 +6,6 @@ Author: ZZZ
 - `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
 - `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
   
-20261228 v1.12  
-1.Deck Builder Portal與Card Search新增幻想ノ宴(gensou_utage_deckeditor)，快取版本更新  
-  
 20261224 v1.11  
 1.Deck Builder Portal與Card Search新增Xross Stars(XrossStars_deckeditor)，快取版本更新  
   
