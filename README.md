@@ -6,6 +6,9 @@ Author: ZZZ
 - `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
 - `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
   
+20261230 v1.14  
+1.Deck Builder Portal與Card Search新增東方如何月(ikangetsu_deckeditor)，快取版本更新  
+  
 20261230 v1.13  
 1.Flesh and Blood的預覽圖改用官方卡圖(標示© Legend Story Studios；官方禁止第三方工具使用logo)，快取版本更新  
   
