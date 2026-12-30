@@ -21,6 +21,14 @@
   .logo .fallback{display:none;font-size:30px;font-weight:800;letter-spacing:2px;color:#222}
   .logo.dark .fallback{color:#fff}
   .logo.noimg img{display:none}.logo.noimg .fallback{display:block}
+  /* Flesh and Blood：官方禁止第三方工具使用 logo，改放卡圖並標示著作權 */
+  .logo.fan{position:relative;overflow:hidden;background:#4a1414}
+  .logo.fan img{max-height:none;height:122px;width:auto;border-radius:5px;margin:-10px -8px 0;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+  .logo.fan img:nth-of-type(1){transform:rotate(-9deg) translateY(4px)}
+  .logo.fan img:nth-of-type(2){position:relative;z-index:1}
+  .logo.fan img:nth-of-type(3){transform:rotate(9deg) translateY(4px)}
+  .logo.fan .copy{position:absolute;right:0;bottom:0;z-index:2;padding:1px 6px;font-size:10px;line-height:1.5;color:#fff;background:rgba(0,0,0,.65);border-radius:5px 0 0 0;white-space:nowrap}
+  .logo.fan.noimg .copy{display:none}
   .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
   .body h2{margin:0;font-size:18px}
   .body .desc{margin:0;color:var(--sub);font-size:14px}
@@ -315,7 +323,9 @@
   </section>
 
   <section class="card">
-    <a class="logo noimg" style="background:#4a1414" href="https://relax100002000.github.io/FAB_deckeditor/">
+    <a class="logo fan" href="https://relax100002000.github.io/FAB_deckeditor/">
+      <img src="https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/WTR001.webp" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg')"><img src="https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/WTR113.webp" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg')"><img src="https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/normal/WTR038.webp" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg')">
+      <span class="copy">© Legend Story Studios</span>
       <span class="fallback" style="color:#fff7ea">Flesh and Blood</span>
     </a>
     <div class="body">

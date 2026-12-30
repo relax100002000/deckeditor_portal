@@ -31,6 +31,14 @@
   .logo img{max-width:100%;max-height:64px;object-fit:contain}
   .logo .fallback{display:none;font-weight:800;color:#222;text-align:center}
   .logo.noimg img{display:none}.logo.noimg .fallback{display:block}
+  /* Flesh and Blood：官方禁止第三方工具使用 logo，改放卡圖並標示著作權 */
+  .logo.fan{position:relative;overflow:hidden;background:#4a1414}
+  .logo.fan img{max-height:none;height:68px;width:auto;border-radius:5px;margin:-8px -9px 0;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+  .logo.fan img:nth-of-type(1){transform:rotate(-9deg) translateY(4px)}
+  .logo.fan img:nth-of-type(2){position:relative;z-index:1}
+  .logo.fan img:nth-of-type(3){transform:rotate(9deg) translateY(4px)}
+  .logo.fan .copy{position:absolute;right:0;bottom:0;z-index:2;padding:1px 6px;font-size:8px;line-height:1.5;color:#fff;background:rgba(0,0,0,.65);border-radius:5px 0 0 0;white-space:nowrap}
+  .logo.fan.noimg .copy{display:none}
   .info{flex:1;padding:12px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}
   .info h2{margin:0;font-size:17px}
   .info p{margin:0;color:var(--sub);font-size:13px}
@@ -172,7 +180,7 @@
   </a>
 
   <a class="item" href="https://relax100002000.github.io/FAB_deckeditor/search/">
-    <div class="logo noimg" style="background:#4a1414"><span class="fallback" style="color:#fff7ea">Flesh and Blood</span></div>
+    <div class="logo fan"><img src="https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/WTR001.webp" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg')"><img src="https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/WTR113.webp" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg')"><img src="https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/small/WTR038.webp" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg')"><span class="copy">© Legend Story Studios</span><span class="fallback" style="color:#fff7ea">Flesh and Blood</span></div>
     <div class="info"><h2>Flesh and Blood（FAB）</h2><p>Flesh and Blood 卡片搜尋（非官方）</p></div>
     <div class="go">›</div>
   </a>
