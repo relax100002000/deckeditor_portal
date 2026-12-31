@@ -6,6 +6,9 @@ Author: ZZZ
 - `index.html`：Deck Builder Portal，列出各遊戲的組牌器  
 - `search_index.html`：Card Search，列出各遊戲的卡片搜尋頁，可安裝成手機 APP  
   
+20261231 v1.18  
+1.レギオンズ！改用官方logo(取自官方總合規則書)，快取版本更新  
+  
 20261231 v1.17  
 1.Deck Builder Portal與Card Search新增レギオンズ！(LEGIONS_deckeditor)，快取版本更新  
   
